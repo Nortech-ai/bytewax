@@ -13,7 +13,7 @@ bincode = { version = "1.3.3" }
 chrono = { version = "0.4", default_features = false, features = [ "serde" ] }
 futures = { version = "0.3.21" }
 num = { version = "0.4.0" }
-pyo3 = { version = "0.18.3", features = ["macros", "chrono"] }
+pyo3 = { version = "0.24.1", features = ["macros", "chrono"] }
 serde = { version = "1.0.134" }
 serde_test = { version = "1.0.134" }
 sqlx = { version = "0.6.1", features = [ "runtime-tokio-rustls", "postgres", "sqlite", "chrono" ] }
@@ -42,7 +42,7 @@ sasl2-sys = {version="0.1.20",features=["vendored","openssl-vendored"]}
 openssl-src = { version = "111", default-features = false, features = ["force-engine"] }
 
 [dev-dependencies]
-pyo3 = { version = "0.18.3", default-features = false, features = ["macros", "chrono"] }
+pyo3 = { version = "0.24.1", default-features = false, features = ["macros", "chrono"] }
 
 [features]
 extension-module = ["pyo3/extension-module"]
